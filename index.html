@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Luminex - Create stunning AI-generated artwork from text prompts using various art styles. Transform your ideas into beautiful images with AI.">
+    <title>Luminex - AI Image Generation</title>
+
+    <!-- Favicons -->
+    <link rel="icon" type="image/png" sizes="32x32" href="resources/icons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="resources/icons/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="resources/icons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="resources/icons/android-chrome-192x192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="resources/icons/android-chrome-512x512.png">
+    <link rel="manifest" href="resources/icons/site.webmanifest">
+    <meta name="theme-color" content="#2A3C5E">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>Luminex</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" data-translate="nav.home">Home</a></li>
+                <li><a href="#features" data-translate="nav.features">Features</a></li>
+                <li><a href="#showcase" data-translate="nav.showcase">Showcase</a></li>
+                <li><a href="#about" data-translate="nav.about">About</a></li>
+                <li class="language-switcher">
+                    <select id="languageSelect" aria-label="Language selector">
+                        <option value="en">English</option>
+                        <option value="tr">Türkçe</option>
+                    </select>
+                </li>
+            </ul>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge" data-translate="hero.badge">✨ AI-Powered Image Generation</div>
+                <h1 class="hero-title" data-translate="hero.title">Create Stunning Artwork with AI</h1>
+                <p class="hero-subtitle" data-translate="hero.subtitle">Luminex transforms your text prompts into beautiful AI-generated images using various art styles. Discover featured styles, premium options, and create unique artwork.</p>
+                <div class="hero-buttons">
+                    <a href="https://apps.apple.com/app/id6757015007" id="appStoreLink" class="btn btn-appstore"
+                        aria-label="Download on the App Store">
+                        <img src="resources/icons/en/appstore.svg" alt="Download on the App Store" id="appStoreIcon">
+                    </a>
+                    <a href="#features" class="btn btn-secondary" data-translate="hero.learnMore">Learn More</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="phone-mockup">
+                    <img src="resources/icons/app-icon.png" alt="Luminex" class="hero-app-icon"
+                        onerror="this.style.display='none';">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Features</span>
+                <h2 class="section-title" data-translate="features.title">Powerful Features</h2>
+                <p class="section-subtitle" data-translate="features.subtitle">Everything you need to create stunning AI artwork</p>
+            </div>
+            <div class="bento-grid">
+                <div class="bento-item">
+                    <div class="bento-content">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                            </svg>
+                        </div>
+                        <h3 class="feature-title" data-translate="features.generation.title">AI Image Generation</h3>
+                        <p class="feature-description" data-translate="features.generation.description">Transform your text prompts into stunning artwork using advanced AI technology powered by Gemini.</p>
+                    </div>
+                </div>
+                <div class="bento-item">
+                    <div class="bento-content">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M7 7h.01M7 3h5c.512 0 1.024.195 1.414.586l7 7a2 2 0 010 2.828l-7 7a2 2 0 01-2.828 0l-7-7A1.994 1.994 0 013 12V7a4 4 0 014-4z" />
+                            </svg>
+                        </div>
+                        <h3 class="feature-title" data-translate="features.styles.title">Art Style Library</h3>
+                        <p class="feature-description" data-translate="features.styles.description">Choose from a vast collection of art styles including fantasy, portraits, abstract, vintage, and premium styles.</p>
+                    </div>
+                </div>
+                <div class="bento-item">
+                    <div class="bento-content">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2L2 7L12 12L22 7L12 2Z" />
+                                <path d="M2 17L12 22L22 17" />
+                                <path d="M2 12L12 17L22 12" />
+                            </svg>
+                        </div>
+                        <h3 class="feature-title" data-translate="features.categories.title">Style Categories</h3>
+                        <p class="feature-description" data-translate="features.categories.description">Browse styles organized by categories. Discover featured styles and premium options to enhance your creations.</p>
+                    </div>
+                </div>
+                <div class="bento-item">
+                    <div class="bento-content">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                        </div>
+                        <h3 class="feature-title" data-translate="features.gallery.title">Creation Gallery</h3>
+                        <p class="feature-description" data-translate="features.gallery.description">View and manage all your generated images. Browse your creation history with filters and search options.</p>
+                    </div>
+                </div>
+                <div class="bento-item">
+                    <div class="bento-content">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                                <path
+                                    d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                            </svg>
+                        </div>
+                        <h3 class="feature-title" data-translate="features.aspect.title">Aspect Ratios</h3>
+                        <p class="feature-description" data-translate="features.aspect.description">Choose from multiple aspect ratios for your images. Premium ratios available for enhanced creativity.</p>
+                    </div>
+                </div>
+                <div class="bento-item">
+                    <div class="bento-content">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z" />
+                            </svg>
+                        </div>
+                        <h3 class="feature-title" data-translate="features.recent.title">Recently Used</h3>
+                        <p class="feature-description" data-translate="features.recent.description">Quick access to your recently used styles. Streamline your workflow with easy style selection.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Showcase Section -->
+    <section id="showcase" class="showcase">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">App Showcase</span>
+                <h2 class="section-title" data-translate="showcase.title">See Luminex in Action</h2>
+                <p class="section-subtitle" data-translate="showcase.subtitle">Discover how Luminex transforms your ideas into stunning artwork</p>
+            </div>
+            <div class="showcase-carousel">
+                <div class="showcase-item">
+                    <div class="showcase-image">
+                        <img src="resources/screenshots/screenshot-1.png" alt="Dashboard"
+                            class="showcase-screenshot"
+                            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="showcase-placeholder" style="display: none;">
+                            <div class="showcase-content-preview">
+                                <div class="preview-header"></div>
+                                <div class="preview-body">
+                                    <div class="preview-line"></div>
+                                    <div class="preview-line short"></div>
+                                    <div class="preview-line"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="showcase-caption">
+                        <h3 data-translate="showcase.dashboard.title">Discover & Create</h3>
+                        <p data-translate="showcase.dashboard.description">Browse normal categories, featured styles, and premium options. Click to start creating your artwork.</p>
+                    </div>
+                </div>
+                <div class="showcase-item">
+                    <div class="showcase-image">
+                        <img src="resources/screenshots/screenshot-2.png" alt="Creating AI Image"
+                            class="showcase-screenshot"
+                            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="showcase-placeholder" style="display: none;">
+                            <div class="showcase-content-preview">
+                                <div class="preview-header"></div>
+                                <div class="preview-body">
+                                    <div class="preview-line"></div>
+                                    <div class="preview-line short"></div>
+                                    <div class="preview-line"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="showcase-caption">
+                        <h3 data-translate="showcase.create.title">Bring Ideas to Life</h3>
+                        <p data-translate="showcase.create.description">Enter your prompt, select artwork size, and choose your preferred art style to generate unique images.</p>
+                    </div>
+                </div>
+                <div class="showcase-item">
+                    <div class="showcase-image">
+                        <img src="resources/screenshots/screenshot-3.png" alt="Result View"
+                            class="showcase-screenshot"
+                            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="showcase-placeholder" style="display: none;">
+                            <div class="showcase-content-preview">
+                                <div class="preview-header"></div>
+                                <div class="preview-body">
+                                    <div class="preview-line"></div>
+                                    <div class="preview-line short"></div>
+                                    <div class="preview-line"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="showcase-caption">
+                        <h3 data-translate="showcase.result.title">Your Artwork, Instantly</h3>
+                        <p data-translate="showcase.result.description">View your generated artwork in full detail with options to save, share, or create variations.</p>
+                    </div>
+                </div>
+                <div class="showcase-item">
+                    <div class="showcase-image">
+                        <img src="resources/screenshots/screenshot-4.png" alt="Creation List"
+                            class="showcase-screenshot"
+                            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="showcase-placeholder" style="display: none;">
+                            <div class="showcase-content-preview">
+                                <div class="preview-header"></div>
+                                <div class="preview-body">
+                                    <div class="preview-line"></div>
+                                    <div class="preview-line short"></div>
+                                    <div class="preview-line"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="showcase-caption">
+                        <h3 data-translate="showcase.gallery.title">Your Art Collection</h3>
+                        <p data-translate="showcase.gallery.description">Browse all your generated images in your personal gallery. Filter and organize your creations.</p>
+                    </div>
+                </div>
+                <div class="showcase-item">
+                    <div class="showcase-image">
+                        <img src="resources/screenshots/screenshot-5.png" alt="Style Selection"
+                            class="showcase-screenshot"
+                            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="showcase-placeholder" style="display: none;">
+                            <div class="showcase-content-preview">
+                                <div class="preview-header"></div>
+                                <div class="preview-body">
+                                    <div class="preview-line"></div>
+                                    <div class="preview-line short"></div>
+                                    <div class="preview-line"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="showcase-caption">
+                        <h3 data-translate="showcase.style.title">Find Your Style</h3>
+                        <p data-translate="showcase.style.description">Choose from the complete style list. Browse recently used styles, premium options, and newly added styles.</p>
+                    </div>
+                </div>
+                <div class="showcase-item">
+                    <div class="showcase-image">
+                        <img src="resources/screenshots/screenshot-6.png" alt="Category Styles"
+                            class="showcase-screenshot"
+                            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="showcase-placeholder" style="display: none;">
+                            <div class="showcase-content-preview">
+                                <div class="preview-header"></div>
+                                <div class="preview-body">
+                                    <div class="preview-line"></div>
+                                    <div class="preview-line short"></div>
+                                    <div class="preview-line"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="showcase-caption">
+                        <h3 data-translate="showcase.category.title">Browse by Category</h3>
+                        <p data-translate="showcase.category.description">Explore styles organized by specific categories like Fantasy, Portraits, Abstract, and Vintage.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="about" class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title" data-translate="about.title">About Luminex</h2>
+                <p class="cta-description" data-translate="about.description">Luminex is an innovative AI-powered image generation app that transforms your text prompts into stunning artwork. Using advanced artificial intelligence powered by Gemini, we help you create unique images with various art styles, from fantasy to portraits, abstract to vintage.</p>
+                <div class="cta-features">
+                    <div class="cta-feature">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                            <path d="M5 13l4 4L19 7" />
+                        </svg>
+                        <span data-translate="about.feature1">AI-powered image generation</span>
+                    </div>
+                    <div class="cta-feature">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                            <path d="M5 13l4 4L19 7" />
+                        </svg>
+                        <span data-translate="about.feature2">Vast art style library</span>
+                    </div>
+                    <div class="cta-feature">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                            <path d="M5 13l4 4L19 7" />
+                        </svg>
+                        <span data-translate="about.feature3">Premium styles and features</span>
+                    </div>
+                </div>
+                <div class="cta-buttons">
+                    <a href="https://apps.apple.com/app/id6757015007" id="appStoreLink2" class="btn btn-appstore-large"
+                        aria-label="Download on the App Store">
+                        <img src="resources/icons/en/appstore.svg" alt="Download on the App Store" id="appStoreIcon2">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>Luminex</h3>
+                    <p data-translate="footer.description">Luminex - Your AI-powered image generation app
+                    </p>
+                </div>
+                <div class="footer-links">
+                    <h4>Links</h4>
+                    <ul>
+                        <li><a href="content/en/privacy-policy.html" data-translate="footer.links.privacy"
+                                id="privacyLink">Privacy Policy</a></li>
+                        <li><a href="content/en/terms-of-service.html" data-translate="footer.links.terms"
+                                id="termsLink">Terms of Service</a></li>
+                        <li><a href="content/en/kvkk.html" id="kvkkLink">KVKK</a></li>
+                        <li><a href="mailto:admin.luminex@roxyapps.net"
+                                data-translate="footer.links.contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-translate="footer.copyright">© 2025 Luminex. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

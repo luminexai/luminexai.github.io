@@ -1,0 +1,90 @@
+{
+  "nav": {
+    "home": "Ana Sayfa",
+    "features": "Özellikler",
+    "showcase": "Galeri",
+    "about": "Hakkında"
+  },
+  "hero": {
+    "badge": "✨ AI Destekli Görüntü Oluşturma",
+    "title": "AI ile Muhteşem Sanat Eserleri Oluşturun",
+    "subtitle": "Luminex, metin promptlarınızı çeşitli sanat stilleri kullanarak güzel AI ile oluşturulmuş görüntülere dönüştürür. Öne çıkan stilleri, premium seçenekleri keşfedin ve benzersiz sanat eserleri oluşturun.",
+    "cta": "Hemen İndirin",
+    "learnMore": "Daha Fazla Bilgi"
+  },
+  "features": {
+    "title": "Güçlü Özellikler",
+    "subtitle": "Muhteşem AI sanat eserleri oluşturmak için ihtiyacınız olan her şey",
+    "generation": {
+      "title": "AI Görüntü Oluşturma",
+      "description": "Gemini tarafından desteklenen gelişmiş AI teknolojisi kullanarak metin promptlarınızı muhteşem sanat eserlerine dönüştürün."
+    },
+    "styles": {
+      "title": "Sanat Stili Kütüphanesi",
+      "description": "Fantastik, portreler, soyut, vintage ve premium stiller dahil olmak üzere geniş bir sanat stili koleksiyonundan seçim yapın."
+    },
+    "categories": {
+      "title": "Stil Kategorileri",
+      "description": "Kategorilere göre düzenlenmiş stilleri keşfedin. Öne çıkan stilleri ve premium seçenekleri keşfederek yaratımlarınızı geliştirin."
+    },
+    "gallery": {
+      "title": "Oluşturma Galerisi",
+      "description": "Oluşturduğunuz tüm görüntüleri görüntüleyin ve yönetin. Filtreler ve arama seçenekleri ile oluşturma geçmişinize göz atın."
+    },
+    "aspect": {
+      "title": "En-Boy Oranları",
+      "description": "Görüntüleriniz için birden fazla en-boy oranı arasından seçim yapın. Gelişmiş yaratıcılık için premium oranlar mevcuttur."
+    },
+    "recent": {
+      "title": "Son Kullanılanlar",
+      "description": "Son kullandığınız stillere hızlı erişim. Kolay stil seçimi ile iş akışınızı kolaylaştırın."
+    }
+  },
+  "showcase": {
+    "title": "Luminex'ı Keşfedin",
+    "subtitle": "Fikirlerinizin nasıl muhteşem sanat eserlerine dönüştüğünü görün",
+    "dashboard": {
+      "title": "Keşfet & Oluştur",
+      "description": "Normal kategorileri, öne çıkan stilleri ve premium seçenekleri keşfedin. Sanat eserinizi oluşturmaya başlamak için tıklayın."
+    },
+    "create": {
+      "title": "Fikirleri Hayata Geçir",
+      "description": "Benzersiz görüntüler oluşturmak için promptunuzu girin, sanat eseri boyutunu seçin ve tercih ettiğiniz sanat stilini seçin."
+    },
+    "result": {
+      "title": "Sanat Eseriniz, Anında",
+      "description": "Oluşturduğunuz sanat eserini tam detayda görüntüleyin, kaydetme, paylaşma veya varyasyonlar oluşturma seçenekleriyle."
+    },
+    "gallery": {
+      "title": "Sanat Koleksiyonunuz",
+      "description": "Kişisel galerinizde oluşturduğunuz tüm görüntülere göz atın. Yaratımlarınızı filtreleyin ve düzenleyin."
+    },
+    "style": {
+      "title": "Stilinizi Bulun",
+      "description": "Tam stil listesinden seçim yapın. Son kullanılan stilleri, premium seçenekleri ve yeni eklenen stilleri keşfedin."
+    },
+    "category": {
+      "title": "Kategoriye Göre Keşfet",
+      "description": "Fantastik, Portreler, Soyut ve Vintage gibi belirli kategorilere göre düzenlenmiş stilleri keşfedin."
+    }
+  },
+  "about": {
+    "title": "Luminex Hakkında",
+    "subtitle": "AI destekli görüntü oluşturma uygulamanız",
+    "description": "Luminex, metin promptlarınızı muhteşem sanat eserlerine dönüştüren yenilikçi bir AI destekli görüntü oluşturma uygulamasıdır. Gemini tarafından desteklenen gelişmiş yapay zeka kullanarak, fantastikten portrelere, soyuttan vintage'a kadar çeşitli sanat stilleriyle benzersiz görüntüler oluşturmanıza yardımcı oluyoruz.",
+    "mission": "Misyonumuz AI destekli yaratıcılığı herkese erişilebilir kılmaktır. İster sanatçı, ister tasarımcı olun, ya da sadece fikirlerinizi hayata geçirmek istiyorsanız, Luminex güzel sanat eserleri oluşturmanıza zahmetsizce yardımcı olmak için burada.",
+    "feature1": "AI destekli görüntü oluşturma",
+    "feature2": "Geniş sanat stili kütüphanesi",
+    "feature3": "Premium stiller ve özellikler",
+    "feature4": "Oluşturma galerisi yönetimi"
+  },
+  "footer": {
+    "description": "Luminex - AI destekli görüntü oluşturma uygulamanız",
+    "links": {
+      "privacy": "Gizlilik Politikası",
+      "terms": "Kullanım Koşulları",
+      "contact": "İletişim"
+    },
+    "copyright": "© 2025 Luminex. Tüm hakları saklıdır."
+  }
+}

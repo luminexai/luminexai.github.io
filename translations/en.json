@@ -1,0 +1,90 @@
+{
+  "nav": {
+    "home": "Home",
+    "features": "Features",
+    "showcase": "Showcase",
+    "about": "About"
+  },
+  "hero": {
+    "badge": "✨ AI-Powered Image Generation",
+    "title": "Create Stunning Artwork with AI",
+    "subtitle": "Luminex transforms your text prompts into beautiful AI-generated images using various art styles. Discover featured styles, premium options, and create unique artwork.",
+    "cta": "Get Started",
+    "learnMore": "Learn More"
+  },
+  "features": {
+    "title": "Powerful Features",
+    "subtitle": "Everything you need to create stunning AI artwork",
+    "generation": {
+      "title": "AI Image Generation",
+      "description": "Transform your text prompts into stunning artwork using advanced AI technology powered by Gemini."
+    },
+    "styles": {
+      "title": "Art Style Library",
+      "description": "Choose from a vast collection of art styles including fantasy, portraits, abstract, vintage, and premium styles."
+    },
+    "categories": {
+      "title": "Style Categories",
+      "description": "Browse styles organized by categories. Discover featured styles and premium options to enhance your creations."
+    },
+    "gallery": {
+      "title": "Creation Gallery",
+      "description": "View and manage all your generated images. Browse your creation history with filters and search options."
+    },
+    "aspect": {
+      "title": "Aspect Ratios",
+      "description": "Choose from multiple aspect ratios for your images. Premium ratios available for enhanced creativity."
+    },
+    "recent": {
+      "title": "Recently Used",
+      "description": "Quick access to your recently used styles. Streamline your workflow with easy style selection."
+    }
+  },
+  "showcase": {
+    "title": "See Luminex in Action",
+    "subtitle": "Discover how Luminex transforms your ideas into stunning artwork",
+    "dashboard": {
+      "title": "Discover & Create",
+      "description": "Browse normal categories, featured styles, and premium options. Click to start creating your artwork."
+    },
+    "create": {
+      "title": "Bring Ideas to Life",
+      "description": "Enter your prompt, select artwork size, and choose your preferred art style to generate unique images."
+    },
+    "result": {
+      "title": "Your Artwork, Instantly",
+      "description": "View your generated artwork in full detail with options to save, share, or create variations."
+    },
+    "gallery": {
+      "title": "Your Art Collection",
+      "description": "Browse all your generated images in your personal gallery. Filter and organize your creations."
+    },
+    "style": {
+      "title": "Find Your Style",
+      "description": "Choose from the complete style list. Browse recently used styles, premium options, and newly added styles."
+    },
+    "category": {
+      "title": "Browse by Category",
+      "description": "Explore styles organized by specific categories like Fantasy, Portraits, Abstract, and Vintage."
+    }
+  },
+  "about": {
+    "title": "About Luminex",
+    "subtitle": "Your AI-powered image generation app",
+    "description": "Luminex is an innovative AI-powered image generation app that transforms your text prompts into stunning artwork. Using advanced artificial intelligence powered by Gemini, we help you create unique images with various art styles, from fantasy to portraits, abstract to vintage.",
+    "mission": "Our mission is to make AI-powered creativity accessible to everyone. Whether you're an artist, designer, or just want to bring your ideas to life, Luminex is here to help you create beautiful artwork effortlessly.",
+    "feature1": "AI-powered image generation",
+    "feature2": "Vast art style library",
+    "feature3": "Premium styles and features",
+    "feature4": "Creation gallery management"
+  },
+  "footer": {
+    "description": "Luminex - Your AI-powered image generation app",
+    "links": {
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service",
+      "contact": "Contact"
+    },
+    "copyright": "© 2025 Luminex. All rights reserved."
+  }
+}
